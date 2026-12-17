@@ -1,0 +1,7 @@
+1528 Tesla 7 Electric 10000 0 available
+5656 safari 7 petrol 4600 20241016 available
+4566 harrier 5 petrol 4500 20241016 available
+4321 ertiga 7 petrol 3000 20241018 available
+1234 nexon 5 petrol 2500 20241019 available
+0 Ertiga 7 CNG 3000 20241016 rented
+5678 swift 5 p 3000 20241025 rented
